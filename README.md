@@ -1,16 +1,44 @@
 # todo_app
 
-A new Flutter project.
+# ToDo App ✅
 
-## Getting Started
+A simple and efficient ToDo mobile application built with Flutter to help users manage daily tasks easily with a clean and intuitive interface.
 
-This project is a starting point for a Flutter application.
+## 📱 Overview
+The ToDo App allows users to create, update, and manage their daily tasks.  
+The application focuses on simplicity, usability, and smooth performance using Flutter.
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
+- Add new tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed
+- Local data storage
+- Clean and user-friendly UI
+- Responsive design for different screen sizes
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Tech Stack
+- **Flutter**
+- **Dart**
+- **Material Design**
+- **Local Storage** (SharedPreferences / SQLite)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎨 UI/UX
+- Designed with a focus on simplicity and clarity  
+- Clean layout and easy navigation  
+- User-friendly task management experience  
+
+## 📸 Screenshots
+(Add app screenshots here)
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Flutter SDK
+- Dart
+- Android Studio or VS Code
+
+### Installation
+1. Clone the repository:
+```bash
+git clone https://github.com/salsabeel281/ToDo_App.git
